@@ -11,6 +11,12 @@ Most work can be scoped and delivered through **written/asynchronous communicati
 
 **Need a small Webhook JSON → CSV job without a call?** [Use the fixed-scope buyer checklist](guides/webhook-to-csv-fixed-scope-quote-checklist.md) and [request a written quote](https://github.com/tanhaien/aki-python-automation-portfolio/issues/new?template=service_quote.yml). No credentials or customer data in public issues.
 
+### Agent guardrail pilot — $49 fixed
+
+For a single Python/API/MCP agent workflow: map allowed tools, prevent duplicate dispatch and unapproved writes, test simulated budget boundaries, and document decisions and integration gaps. Existing standalone synthetic reference demo: eight local acceptance tests passed; it is an in-memory, single-process mock, not a production security guarantee. No paid API or hosting included. Written scope review and funded milestone before customer-specific work; production deployment quoted separately.
+
+**[Request a $49 pilot](https://github.com/tanhaien/aki-python-automation-portfolio/issues/new?template=service_quote.yml)** — describe one workflow and one failure using synthetic examples only; no credentials, private files, or personal data. Asynchronous communication.
+
 ## Demos
 
 | Example | Features | Proof |
